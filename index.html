@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoJabón - Natural y Sustentable</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">🌿 EcoJabón</div>
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#productos">Colección</a>
+                <a href="#personalizar" class="active-link">Crea el Tuyo</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Pureza Natural para tu Piel</h1>
+            <p>Jabones artesanales, ecológicos y libres de plásticos. Cuida de ti mientras cuidas del planeta.</p>
+            <a href="#personalizar" class="btn">Diseñar mi Jabón</a>
+        </div>
+    </section>
+
+    <section id="beneficios" class="features">
+        <h2>¿Por qué elegirnos?</h2>
+        <div class="grid-container">
+            <div class="feature-card">
+                <span class="feature-icon">🌱</span>
+                <h3>100% Orgánico</h3>
+                <p>Elaborados con aceites esenciales y plantas botánicas libres de pesticidas.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">♻️</span>
+                <h3>Zero Waste</h3>
+                <p>Empaques biodegradables y compostables. Decimos no al plástico.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">🐰</span>
+                <h3>Cruelty Free</h3>
+                <p>Amamos a los animales. Ninguno de nuestros productos es testeado en ellos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="products">
+        <h2 class="section-title">Nuestros Favoritos</h2>
+        <div class="grid-container">
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="product-info">
+                    <h3>Lavanda Relax</h3>
+                    <p class="price">$8.50</p>
+                    <p class="desc">Calmante y regenerador.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1607006410001-9a4502b82059?auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="product-info">
+                    <h3>Avena y Miel</h3>
+                    <p class="price">$9.00</p>
+                    <p class="desc">Exfoliación suave.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="product-info">
+                    <h3>Carbón Activado</h3>
+                    <p class="price">$8.00</p>
+                    <p class="desc">Detox profundo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="personalizar" class="custom-section">
+        <h2>Diseña tu Jabón Ideal</h2>
+        <p class="section-desc">Elige cada detalle y crearemos una fórmula única solo para tu piel.</p>
+        
+        <form id="customForm" class="custom-form">
+            <div class="form-grid">
+                
+                <div class="form-group">
+                    <label>1. Forma del Jabón</label>
+                    <select name="forma">
+                        <option value="rectangular">Rectangular Rústico</option>
+                        <option value="ovalado">Ovalado Suave</option>
+                        <option value="cubo">Cubo Minimalista</option>
+                        <option value="corazon">Corazón</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>2. Peso</label>
+                    <select name="peso">
+                        <option value="90g">90g (Pequeño)</option>
+                        <option value="120g">120g (Estándar)</option>
+                        <option value="150g">150g (Grande)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>3. Aroma / Esencia</label>
+                    <select name="aroma">
+                        <option value="lavanda">Lavanda Francesa</option>
+                        <option value="vainilla">Vainilla & Coco</option>
+                        <option value="citricos">Cítricos Energizantes</option>
+                        <option value="eucalipto">Eucalipto & Menta</option>
+                        <option value="sin_aroma">Sin Aroma (Hipoalergénico)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>4. Textura Deseada</label>
+                    <select name="textura">
+                        <option value="cremoso">Lisa y Cremosa</option>
+                        <option value="rustica">Rústica con Semillas</option>
+                        <option value="marmolada">Efecto Marmolado</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group full-width">
+                <label>5. Color Principal (Pigmentos Naturales)</label>
+                <div class="color-picker">
+                    <label class="color-label">
+                        <input type="radio" name="color" value="rosa">
+                        <span class="swatch" style="background-color: #D4A5A5;"></span>
+                    </label>
+                    <label class="color-label">
+                        <input type="radio" name="color" value="verde">
+                        <span class="swatch" style="background-color: #A3C9A8;"></span>
+                    </label>
+                    <label class="color-label">
+                        <input type="radio" name="color" value="amarillo">
+                        <span class="swatch" style="background-color: #FFE5B4;"></span>
+                    </label>
+                    <label class="color-label">
+                        <input type="radio" name="color" value="lila">
+                        <span class="swatch" style="background-color: #DCD0FF;"></span>
+                    </label>
+                    <label class="color-label">
+                        <input type="radio" name="color" value="blanco" checked>
+                        <span class="swatch" style="background-color: #F5F5F5; border: 1px solid #ccc;"></span>
+                    </label>
+                    <label class="color-label">
+                        <input type="radio" name="color" value="carbon">
+                        <span class="swatch" style="background-color: #333;"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group full-width checkbox-wrapper">
+                <input type="checkbox" id="exfoliante" name="exfoliante">
+                <label for="exfoliante" class="checkbox-label">
+                    <span class="check-title">✨ ¿Agregar Exfoliante?</span>
+                    <span class="check-desc">Añadiremos semillas de amapola o café molido para renovar tu piel.</span>
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-block">Cotizar mi Jabón</button>
+        </form>
+    </section>
+
+    <section id="contacto" class="contact">
+        <h2>Suscríbete</h2>
+        <p class="contact-text">Recibe noticias y descuentos especiales.</p>
+        
+        <form id="miFormulario">
+            <input type="email" placeholder="Tu Correo Electrónico" required>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 EcoJabón. Hecho con amor y conciencia 🌎</p>
+    </footer>
+
+    <a href="https://wa.me/+5491137769433?text=Hola%20EcoJabón,%20quisiera%20más%20información." class="btn-whatsapp" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24" fill="white">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+    </a>
+
+    <script>
+        // Script para el formulario de suscripción
+        document.getElementById('miFormulario').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias por suscribirte! 🌿');
+            this.reset();
+        });
+
+        // Script para el formulario de personalización
+        document.getElementById('customForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Excelente elección! Hemos guardado tu configuración de jabón personalizado (Simulación de envío de datos).');
+        });
+    </script>
+
+</body>
+</html>
